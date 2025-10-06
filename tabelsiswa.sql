@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS siswa (
+  id SERIAL PRIMARY KEY,      
+  nama VARCHAR(100) NOT NULL,
+  umur INT,
+  jurusan VARCHAR(50)
+);

@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS nilai (
+  id SERIAL PRIMARY KEY,
+  siswa_id INT NOT NULL REFERENCES siswa(id) ON DELETE CASCADE,
+  mata_pelajaran VARCHAR(100) NOT NULL,
+  nilai INT
+);

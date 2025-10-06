@@ -9,3 +9,5 @@ INSERT INTO nilai (siswa_id, mata_pelajaran, nilai) VALUES
   (4, 'Matematika', 80),
   (5, 'Ekonomi', 86),
   (5, 'Geografi', 79);
+
+  --Menginput isi data nilai siswa
